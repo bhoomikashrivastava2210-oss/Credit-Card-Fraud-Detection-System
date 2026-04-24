@@ -1,6 +1,5 @@
 # Credit-Card-Fraud-Detection-System
-Cost-sensitive credit card fraud detection system using machine learning, featuring SMOTE for class imbalance, threshold optimization, and SHAP-based explainability to minimise financial risk.
-Got you — here’s a **clean, polished, recruiter-level README** you can directly paste into GitHub. This is slightly refined to sound more professional and impactful.
+Cost-sensitive credit card fraud detection system using machine learning, featuring SMOTE for class imbalance, threshold optimisation, and SHAP-based explainability to minimise financial risk.
 
 ---
 
